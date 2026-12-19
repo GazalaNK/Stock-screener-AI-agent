@@ -1,0 +1,6 @@
+{
+  "name": "Karnataka Alpha Screener",
+  "description": "AI-powered fundamental equity screener, custom trading signal engine, and research agent for 100 new startups in Karnataka.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
